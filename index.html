@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8fc" />
+    <title>Orbit — Social media planner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="Orbit home">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span>orbit<span class="brand-period">.</span></span>
+        </a>
+
+        <div class="workspace-switcher">
+          <div class="workspace-avatar">S</div>
+          <div class="workspace-copy">
+            <span class="eyebrow">WORKSPACE</span>
+            <strong>Studio North</strong>
+          </div>
+          <span class="chevron" aria-hidden="true">⌄</span>
+        </div>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <span class="nav-label">WORKSPACE</span>
+          <a class="nav-item" href="#overview"><span class="nav-icon">◫</span>Overview</a>
+          <a class="nav-item active" href="#calendar" aria-current="page"><span class="nav-icon">▦</span>Content calendar</a>
+          <a class="nav-item" href="#inbox"><span class="nav-icon">▤</span>Inbox<span class="nav-count">4</span></a>
+          <a class="nav-item" href="#analytics"><span class="nav-icon">⌁</span>Analytics</a>
+
+          <span class="nav-label accounts-label">YOUR CHANNELS <button class="tiny-add" aria-label="Add a channel">+</button></span>
+          <a class="channel-link" href="#instagram"><span class="social-dot instagram">◎</span>Instagram<span class="online-dot"></span></a>
+          <a class="channel-link" href="#tiktok"><span class="social-dot tiktok">♪</span>TikTok<span class="online-dot"></span></a>
+          <a class="channel-link" href="#linkedin"><span class="social-dot linkedin">in</span>LinkedIn<span class="online-dot"></span></a>
+          <a class="channel-link" href="#pinterest"><span class="social-dot pinterest">p</span>Pinterest<span class="online-dot"></span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="upgrade-card">
+            <div class="upgrade-icon">✦</div>
+            <strong>A little more room?</strong>
+            <p>You’re using 8 of 10 scheduled posts this week.</p>
+            <button type="button" class="upgrade-button">Explore plans <span>↗</span></button>
+            <div class="usage-track"><span></span></div>
+          </div>
+          <a class="nav-item settings-link" href="#settings"><span class="nav-icon">⚙</span>Settings</a>
+          <div class="profile-row">
+            <div class="profile-avatar">JD</div>
+            <div class="profile-copy"><strong>Jamie Davis</strong><span>Admin</span></div>
+            <button class="more-button" aria-label="Profile options">•••</button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content" id="calendar">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>Workspace</span><span class="crumb-slash">/</span><strong>Content calendar</strong></div>
+          <div class="topbar-actions">
+            <div class="save-indicator"><span class="save-dot"></span> All changes saved</div>
+            <button class="icon-button help-button" aria-label="Help">?</button>
+            <button class="icon-button notification-button" aria-label="Notifications">♧<span class="notification-dot"></span></button>
+            <button class="top-avatar" aria-label="Open profile">JD</button>
+          </div>
+        </header>
+
+        <div class="page-content">
+          <section class="page-heading">
+            <div>
+              <div class="greeting">MONDAY, DECEMBER 14 <span class="greeting-spark">✳</span></div>
+              <h1>Your content, <span>in orbit.</span></h1>
+              <p class="heading-subtitle">A little planning goes a long way. Here's what's happening across your channels.</p>
+            </div>
+            <button class="primary-button" id="create-post"><span class="button-plus">＋</span> Create post</button>
+          </section>
+
+          <section class="stats-grid" aria-label="This week's overview">
+            <article class="stat-card">
+              <div class="stat-top"><span class="stat-icon purple-icon">▦</span><span class="stat-kicker">THIS WEEK</span><span class="stat-menu">•••</span></div>
+              <div class="stat-value">08 <span class="stat-unit">posts</span></div>
+              <div class="stat-foot"><span class="trend up">↗ 12%</span><span>vs. last week</span><div class="mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-top"><span class="stat-icon green-icon">↗</span><span class="stat-kicker">TOTAL REACH</span><span class="stat-menu">•••</span></div>
+              <div class="stat-value">24.8<span class="stat-unit">k</span></div>
+              <div class="stat-foot"><span class="trend up">↗ 8.4%</span><span>vs. last week</span><div class="mini-bars green-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-top"><span class="stat-icon orange-icon">♡</span><span class="stat-kicker">ENGAGEMENT</span><span class="stat-menu">•••</span></div>
+              <div class="stat-value">6.2<span class="stat-unit">%</span></div>
+              <div class="stat-foot"><span class="trend up">↗ 1.2%</span><span>vs. last week</span><div class="mini-bars orange-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            </article>
+            <article class="tip-card">
+              <div class="tip-decoration" aria-hidden="true">✳</div>
+              <div class="tip-label"><span>✦</span> A LITTLE INSIGHT</div>
+              <p>Your audience is most active on <strong>Thursday at 6 PM.</strong> That's a great time to share something new.</p>
+              <a href="#analytics">See best times <span>→</span></a>
+            </article>
+          </section>
+
+          <section class="calendar-panel" aria-label="Content calendar">
+            <div class="calendar-toolbar">
+              <div class="month-controls">
+                <h2 id="month-title">December 2026</h2>
+                <button class="month-arrow" id="previous-month" aria-label="Previous month">‹</button>
+                <button class="month-arrow" id="next-month" aria-label="Next month">›</button>
+                <button class="today-button" id="today-button">Today</button>
+              </div>
+              <div class="calendar-actions">
+                <div class="view-toggle" aria-label="Calendar view">
+                  <button class="view-option selected" type="button">Month</button>
+                  <button class="view-option" type="button" title="Week view coming soon" disabled>Week</button>
+                </div>
+                <button class="filter-button" id="filter-button"><span class="filter-icon">☷</span> Filters <span class="filter-count" id="filter-count">0</span><span class="filter-chevron">⌄</span></button>
+                <button class="calendar-more" aria-label="More calendar options">•••</button>
+              </div>
+            </div>
+            <div class="channel-filters" id="channel-filters" aria-label="Filter by social channel">
+              <span class="filters-caption">SHOWING</span>
+              <button class="filter-chip selected" data-filter="all"><span class="chip-dot all-dot"></span>All channels</button>
+              <button class="filter-chip" data-filter="instagram"><span class="social-dot instagram">◎</span>Instagram</button>
+              <button class="filter-chip" data-filter="tiktok"><span class="social-dot tiktok">♪</span>TikTok</button>
+              <button class="filter-chip" data-filter="linkedin"><span class="social-dot linkedin">in</span>LinkedIn</button>
+              <button class="filter-chip" data-filter="pinterest"><span class="social-dot pinterest">p</span>Pinterest</button>
+            </div>
+            <div class="calendar-scroll">
+              <div class="calendar-grid" id="calendar-grid">
+                <div class="weekday">MON</div><div class="weekday">TUE</div><div class="weekday">WED</div><div class="weekday">THU</div><div class="weekday">FRI</div><div class="weekday">SAT</div><div class="weekday">SUN</div>
+              </div>
+            </div>
+            <div class="calendar-footer"><span><span class="footer-dot"></span> You're all caught up</span><button id="upcoming-button">View upcoming posts <span>→</span></button></div>
+          </section>
+
+          <footer class="page-footer"><span>Made for the ideas you can't wait to share.</span><span>Need a hand? <a href="#help">We're here for you</a> ✳</span></footer>
+        </div>
+      </main>
+    </div>
+
+    <dialog class="post-dialog" id="post-dialog">
+      <form method="dialog" id="post-form">
+        <div class="dialog-heading">
+          <div><span class="dialog-kicker">NEW CONTENT</span><h2>Create a post</h2></div>
+          <button type="button" class="dialog-close" id="close-dialog" aria-label="Close">×</button>
+        </div>
+        <label class="form-label" for="post-caption">What's on your mind?</label>
+        <textarea id="post-caption" name="caption" rows="4" placeholder="Write something worth stopping the scroll for..." required></textarea>
+        <div class="form-row">
+          <div class="form-field"><label class="form-label" for="post-channel">Share to</label><select id="post-channel" name="channel"><option value="instagram">Instagram</option><option value="tiktok">TikTok</option><option value="linkedin">LinkedIn</option><option value="pinterest">Pinterest</option></select></div>
+          <div class="form-field"><label class="form-label" for="post-date">Publish date</label><input id="post-date" name="date" type="date" required /></div>
+        </div>
+        <div class="form-field time-field"><label class="form-label" for="post-time">Publish time</label><input id="post-time" name="time" type="time" value="10:00" required /></div>
+        <div class="dialog-actions"><button type="button" class="cancel-button" id="cancel-dialog">Cancel</button><button type="submit" class="primary-button">Schedule post <span>→</span></button></div>
+      </form>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
